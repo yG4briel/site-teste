@@ -1,0 +1,229 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitcount+Prop+Double:wght@100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+@font-face {
+    font-family: 'Varino';
+    src: url(../fontes/Varino\ -\ Normal.ttf) format('opentype');
+    font-weight: normal;
+}
+
+@media (max-width: 1200px)  {
+    img {
+        opacity: 0;
+        transform: translateY(-50%) scale(0.7);
+        pointer-events: none;
+    }
+    
+}
+
+@media (max-height: 600px) {
+    img {
+        opacity: 0;
+        transform: translateY(-50%) scale(0.7);
+        pointer-events: none;
+    }
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+:root {
+    --cor0: #464162;
+    --cor1: #1e1a34;
+    --cor2: #9870cc;
+    --cor3: #ada0c5;
+    
+    --font1: 'Bitcount Prop Double';
+    --font2: 'Inconsolata';
+    --font3: 'Varino'
+}
+
+header {
+    height: 300px;
+}
+
+header {
+    position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url(../imagens/971.jpg);
+    background-size: cover;
+    background-position: center;
+    filter: blur(15px);
+    z-index: -1;
+}
+
+body {
+    background-color: var(--cor1);
+}
+
+
+
+header h1 {
+    padding-top: 80px;
+    text-align: center;
+    font-family: var(--font3);
+    color: var(--cor1);
+    font-size: 3em;
+    font-weight: normal;
+    text-shadow: 2px 2px 4px rgba(0, 204, 255, 0.596);
+}
+
+
+.titulo  {
+    animation: flutuar 2s ease-in-out infinite alternate,
+               cor 3s infinite;
+}
+
+/* animação de subir e descer */
+@keyframes flutuar {
+    from {
+        transform: translateY(0px);
+    }
+    to {
+        transform: translateY(-10px);
+    }
+}
+
+/* animação de troca de cor */
+@keyframes cor {
+    0% {
+        color: #50b7d3;
+    }
+    50% {
+        color: #316d7e;
+    }
+    100% {
+        color: #316d7e;
+    }
+
+    50% {
+        color: #50b7d3;
+    }
+    0% {
+        color: #316d7e;
+    }
+
+}
+    
+
+nav {
+    box-shadow: 0px 8px 7px 0px #00000018;
+    background-image: linear-gradient(to bottom, var(--cor0) , transparent);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+
+}
+
+nav > a{
+    font-weight: bolder;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    font-size: larger;
+    font-family: var(--font2);
+    
+}
+
+nav > a:hover {
+    color: #1e1a34;
+    background-color: var(--cor2);
+    border-radius: 5px;
+    padding: 5px;
+    transition-duration: 0.7s;
+}
+
+
+main {
+    margin-top: 30px;
+    margin-left: 50px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: var(--cor2);
+    box-shadow: 0px 0px 20px 0px #8969d55e;
+    max-width: 600px;
+    min-width: 200px;
+    min-height: 600px;
+    transition: 0.4s; 
+}
+
+main:hover {
+    transform: scale(1.04);
+    box-shadow: 0px 0px 20px 0px #8a69d5;
+}
+
+
+
+main h2 {
+    font-family: var(--font1);
+    color: var(--cor1);
+    padding-bottom: 30px;
+}
+
+main p {
+    padding-bottom: 20px;
+    text-indent: 30px;
+    line-height: 1.5em;
+    font-family: var(--font2);
+    font-weight: bolder;
+    color: var(--cor1)
+    
+}
+
+main h4 {
+    font-family: var(--font1);
+    color: var(--cor1);
+    padding: 10px;
+}
+
+main ul {
+    padding-left: 20px;
+    font-family: var(--font2);
+    color: var(--cor1);
+    font-weight: bold;
+}
+
+li > a {
+    text-decoration: none;
+    color: rgb(23, 3, 115);
+}
+
+li > a:hover {
+    text-decoration: underline;
+    color: aqua;
+}
+
+img {
+    position: absolute;
+    right: 20px;
+    top: 70vh;
+    margin-right: 60px;
+    width: 35vw;
+    max-width: 600px;
+    min-width: 180px;
+    height: auto;
+    border-radius: 5px;  
+    
+    box-shadow: 0px 0px 20px 0px #09060cb0;
+    transition: 0.5s ;
+}
+
+img:hover {
+    transform: scale(1.1);
+    box-shadow: 
+    0px 0px 20px #8969d559,
+    0px 0px 20px #8969d559,
+    0px 0px 20px #8969d559;
+}
+
